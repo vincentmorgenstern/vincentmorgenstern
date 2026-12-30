@@ -10,4 +10,4 @@ Ich komme aus Deutschland und baue **[Repertwave](https://repertwave.de)**. Dami
 
 **Wo du mich findest**
 
-[Webseite](https://repertwave.de) · [GitHub](https://github.com/repertwave) · [Hugging Face](https://huggingface.co/repertwave) · [LinkedIn](https://www.linkedin.com/company/repertwave/)
+[Webseite](https://repertwave.de) · [GitHub](https://github.com/repertwave) · [Hugging Face](https://huggingface.co/vincentmorgenstern) · [LinkedIn](www.linkedin.com/in/vincent-morgenstern)
