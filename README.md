@@ -1,12 +1,13 @@
-# Hallo, ich bin Vincent 👋
+### Hallo, ich bin Vincent 👋
 
-Ich baue **[Repertwave](https://repertwave.de)**: ein Werkzeug, mit dem Webagenturen und Freelancer
-Betriebe finden, deren Webseite etwas fehlt, und zwar mit Grund, Beleg und fertigem Anschreiben.
+Ich komme aus Deutschland und baue **[Repertwave](https://repertwave.de)**. Damit finden Webagenturen und Freelancer Betriebe, deren Webseite etwas fehlt, und zwar mit Grund, Beleg und fertigem Anschreiben.
 
-Dafür werten wir Millionen Webseiten deutscher Betriebe aus: Technik, Hoster, Shops, Sicherheit.
+**Was ich mache**
 
-- 📊 Offene Zahlen dazu: [webseiten-statistik](https://github.com/repertwave/webseiten-statistik)
-- 🛠️ Gebaut mit Python, FastAPI, PostgreSQL, eigenem Crawler
-- 📍 Deutschland
+- [Repertwave](https://repertwave.de): wertet Millionen Webseiten deutscher Betriebe aus
+- [REON 1.0](https://huggingface.co/repertwave/reon-1.0): Modell, das erkennt, ob eine Webseite veraltet wirkt
+- [Webseiten-Statistik](https://github.com/repertwave/webseiten-statistik): jeden Monat offene Zahlen dazu
 
-Kontakt über [repertwave.de](https://repertwave.de) oder [LinkedIn](https://www.linkedin.com/company/repertwave/).
+**Wo du mich findest**
+
+[Webseite](https://repertwave.de) · [GitHub](https://github.com/repertwave) · [Hugging Face](https://huggingface.co/repertwave) · [LinkedIn](https://www.linkedin.com/company/repertwave/)
